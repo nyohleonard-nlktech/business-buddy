@@ -1,3 +1,11 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/nyohleonard-nlktech/business-buddy/main/assets/readme-banner.svg" alt="StockDesk · Business Buddy — Inventory management · Sales tracking · Small-business workflows" width="100%" />
+
+[![GitHub](https://img.shields.io/badge/Source-GitHub-181717?style=flat-square&logo=github)](https://github.com/nyohleonard-nlktech/business-buddy) [![Live app](https://img.shields.io/badge/Live%20App-Open-0E7490?style=flat-square&logo=googlechrome&logoColor=white)](https://business-buddy.nlk-apps.workers.dev/)
+
+</div>
+
 # StockDesk — Business Buddy
 
 A mobile-first inventory and sales management application for small businesses, built with React, TypeScript, TanStack Start, and Supabase.
